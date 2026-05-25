@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My To-Do List</string>
+    <string name="hint_add_task">Add a new task...</string>
+    <string name="btn_add">Add</string>
+    <string name="empty_state">No tasks yet!\nTap \'Add\' to get started 🚀</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="task_completed">Task completed!</string>
+    <string name="undo">UNDO</string>
+    <string name="tasks_remaining">%d tasks remaining</string>
+    <string name="all_done">All done! 🎉</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A1A2E</color>
+    <color name="primary_dark">#16213E</color>
+    <color name="accent">#E94560</color>
+    <color name="accent_light">#FF6B81</color>
+    <color name="surface">#0F3460</color>
+    <color name="surface_light">#1A4A7A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="task_done">#4CAF50</color>
+    <color name="task_done_bg">#1A4CAF50</color>
+    <color name="delete_red">#FF5252</color>
+    <color name="card_bg">#1E2A4A</color>
+    <color name="input_bg">#162040</color>
+    <color name="status_bar">#0F1B35</color>
+</resources>
